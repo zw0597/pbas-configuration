@@ -1,0 +1,80 @@
+{
+ "WideResNet-50": {
+  "D": 1536,
+  "grid": [
+   36,
+   36
+  ],
+  "P": 1296,
+  "backbone_params_M": 68.88324,
+  "backbone_full_GMACs": 18.888,
+  "backbone_trunc_GMACs": 15.231,
+  "head_GMACs": 5.1,
+  "head_params": 3937792
+ },
+ "ResNet-18": {
+  "D": 384,
+  "grid": [
+   36,
+   36
+  ],
+  "P": 1296,
+  "backbone_params_M": 11.689512,
+  "backbone_full_GMACs": 3.007,
+  "backbone_trunc_GMACs": 2.326,
+  "head_GMACs": 0.705,
+  "head_params": 545152
+ },
+ "ResNet-34": {
+  "D": 384,
+  "grid": [
+   36,
+   36
+  ],
+  "P": 1296,
+  "backbone_params_M": 21.797672,
+  "backbone_full_GMACs": 6.068,
+  "backbone_trunc_GMACs": 5.006,
+  "head_GMACs": 0.705,
+  "head_params": 545152
+ },
+ "MnasNet-A1": {
+  "D": 896,
+  "grid": [
+   18,
+   18
+  ],
+  "P": 324,
+  "backbone_params_M": 3.887038,
+  "backbone_full_GMACs": 0.535,
+  "backbone_trunc_GMACs": 0.462,
+  "head_GMACs": 0.558,
+  "head_params": 1725312
+ },
+ "EfficientNet-B1": {
+  "D": 896,
+  "grid": [
+   9,
+   9
+  ],
+  "P": 81,
+  "backbone_params_M": 7.794184,
+  "backbone_full_GMACs": 0.971,
+  "backbone_trunc_GMACs": 0.936,
+  "head_GMACs": 0.14,
+  "head_params": 1725312
+ },
+ "EfficientNet-B3": {
+  "D": 896,
+  "grid": [
+   18,
+   18
+  ],
+  "P": 324,
+  "backbone_params_M": 12.233232,
+  "backbone_full_GMACs": 1.632,
+  "backbone_trunc_GMACs": 1.583,
+  "head_GMACs": 0.558,
+  "head_params": 1725312
+ }
+}

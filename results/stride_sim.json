@@ -1,0 +1,74 @@
+{
+ "s8_g8": {
+  "defect_px": 8,
+  "stride": 8,
+  "P_AUROC": 100.0,
+  "P_AP": 86.71
+ },
+ "s8_g16": {
+  "defect_px": 8,
+  "stride": 16,
+  "P_AUROC": 99.93,
+  "P_AP": 27.66
+ },
+ "s8_g32": {
+  "defect_px": 8,
+  "stride": 32,
+  "P_AUROC": 94.78,
+  "P_AP": 3.47
+ },
+ "s16_g8": {
+  "defect_px": 16,
+  "stride": 8,
+  "P_AUROC": 100.0,
+  "P_AP": 97.84
+ },
+ "s16_g16": {
+  "defect_px": 16,
+  "stride": 16,
+  "P_AUROC": 99.97,
+  "P_AP": 80.11
+ },
+ "s16_g32": {
+  "defect_px": 16,
+  "stride": 32,
+  "P_AUROC": 99.73,
+  "P_AP": 29.39
+ },
+ "s32_g8": {
+  "defect_px": 32,
+  "stride": 8,
+  "P_AUROC": 99.99,
+  "P_AP": 99.21
+ },
+ "s32_g16": {
+  "defect_px": 32,
+  "stride": 16,
+  "P_AUROC": 99.98,
+  "P_AP": 97.2
+ },
+ "s32_g32": {
+  "defect_px": 32,
+  "stride": 32,
+  "P_AUROC": 99.84,
+  "P_AP": 72.09
+ },
+ "s64_g8": {
+  "defect_px": 64,
+  "stride": 8,
+  "P_AUROC": 99.99,
+  "P_AP": 99.8
+ },
+ "s64_g16": {
+  "defect_px": 64,
+  "stride": 16,
+  "P_AUROC": 99.98,
+  "P_AP": 99.12
+ },
+ "s64_g32": {
+  "defect_px": 64,
+  "stride": 32,
+  "P_AUROC": 99.89,
+  "P_AP": 95.9
+ }
+}

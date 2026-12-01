@@ -1,0 +1,17 @@
+{
+ "nondominated_I_P_FPS_params": [
+  "WideResNet-50",
+  "ResNet-18",
+  "ResNet-34",
+  "MnasNet-A1",
+  "EfficientNet-B1",
+  "EfficientNet-B3"
+ ],
+ "nondominated_I_FPS_params": [
+  "WideResNet-50",
+  "ResNet-18",
+  "MnasNet-A1",
+  "EfficientNet-B1",
+  "EfficientNet-B3"
+ ]
+}

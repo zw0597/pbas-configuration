@@ -1,0 +1,8 @@
+backbone,stages,params_M,grid,fps_rtx3090,i_auroc_seed0,p_auroc_seed0,i_auroc_5seed_mean,i_auroc_5seed_sd,p_auroc_5seed_mean,p_auroc_5seed_sd
+WideResNet-50,"layer2,layer3",68.88,36x36,106,99.5,98.3,,,,
+ResNet-34,"layer2,layer3",21.80,36x36,148,98.4,97.6,,,,
+ResNet-18,"layer2,layer3",11.69,36x36,246,98.5,97.4,97.91,0.62,96.88,0.34
+EfficientNet-B3,"blocks.3,blocks.3,blocks.4,blocks.5,blocks.6",12.23,18x18,52,99.1,96.6,99.14,0.11,96.83,0.06
+EfficientNet-B1,blocks(=blocks.6),7.79,9x9,62,95.1,92.7,,,,
+MnasNet-A1,"blocks.3,blocks.4,blocks.5",3.89,18x18,97,66.9,77.5,,,,
+PBAS published (WRN-50; 400 epochs),"layer2,layer3",68.88,36x36,75,99.8,98.6,,,,
